@@ -1,20 +1,21 @@
 # Hi, I'm Ramavath Tharun 👋
 
-### Aspiring Java Backend Developer | B.Tech Computer Science and Engineering
+### Aspiring Java Backend Developer | B.Tech in Computer Science and Engineering
 
-I'm a Computer Science graduate passionate about Java development, problem-solving, and building practical software applications.
+I'm a Computer Science and Engineering graduate passionate about Java development, problem-solving, and building practical software applications.
 
-I enjoy learning new technologies and applying my knowledge through hands-on projects.
+I enjoy turning concepts into working applications and continuously improving my programming and software development skills through hands-on projects.
 
 ---
 
 ## 🚀 About Me
 
 - 🎓 B.Tech in Computer Science and Engineering (2022–2026)
-- 💻 Interested in Java Backend and Full Stack Development
-- 🌱 Strengthening my Core Java and SQL skills
-- 🔍 Exploring JDBC, MySQL, and backend development
-- 🎯 Working towards becoming a skilled Java Backend Developer
+- 💻 Aspiring Java Backend / Full Stack Developer
+- ☕ Working with Java, Object-Oriented Programming, JDBC, and MySQL
+- 🔍 Interested in backend development, database management, and software design
+- 🌱 Continuously strengthening my Java and problem-solving skills
+- 🎯 Focused on building practical, maintainable software applications
 
 ---
 
@@ -30,6 +31,12 @@ I enjoy learning new technologies and applying my knowledge through hands-on pro
 - CSS
 - React
 
+**Backend Technologies**
+- Core Java
+- Object-Oriented Programming
+- JDBC
+- Maven
+
 **Database**
 - MySQL
 - SQL
@@ -38,13 +45,28 @@ I enjoy learning new technologies and applying my knowledge through hands-on pro
 - IntelliJ IDEA
 - Git
 - GitHub
-- Maven
 
 ---
 
 ## 📂 Featured Projects
 
-### 1. GradePilot – Student Performance Analytics System
+### 1. MediCore – Hospital Operations Management System
+
+A Java-based hospital management application for managing patients, doctors, doctor availability, appointments, medical records, billing, and payments.
+
+**Technologies:** Java, OOP, Encapsulation, Inheritance, Polymorphism, Abstraction, Arrays
+
+[View Project](https://github.com/rajtharun5/MediCore-Java)
+
+### 2. Vehicle Rental Management System
+
+A database-driven application for managing vehicles, customers, rental bookings, payments, and business reports. Implements layered architecture and JDBC transaction management.
+
+**Technologies:** Java, OOP, JDBC, MySQL, SQL, Maven
+
+[View Project](https://github.com/rajtharun5/Vehicle-Rental-Management-System)
+
+### 3. GradePilot – Student Performance Analytics System
 
 A Java console application for managing student records, calculating grades, analyzing class performance, and generating student rankings.
 
@@ -52,32 +74,25 @@ A Java console application for managing student records, calculating grades, ana
 
 [View Project](https://github.com/rajtharun5/GradePilot-Java)
 
-### 2. FinTrack – Personal Finance Management System
+### 4. FinTrack – Personal Finance Management System
 
 A Java console application for tracking income, expenses, financial summaries, category-wise spending, and monthly budgets.
 
-**Technologies:** Java, Methods, Arrays, Scanner, Input Validation
+**Technologies:** Java, Arrays, Methods, Loops, Conditional Statements, Input Validation
 
 [View Project](https://github.com/rajtharun5/FinTrack-Java)
 
-### 3. Vehicle Rental Management System
-
-A Java-based application for managing vehicle rental operations using object-oriented programming and database connectivity.
-
-**Technologies:** Java, OOP, JDBC, Maven, MySQL
-
-[View Project](https://github.com/rajtharun5/Vehicle-Rental-Management-System)
-
 ---
 
-## 📚 Currently Learning
+## 📚 Currently Learning and Exploring
 
-- Core Java and Object-Oriented Programming
 - Java Collections Framework
+- Advanced Core Java concepts
 - SQL and Database Management
-- JDBC
-- Spring and Spring Boot
-- REST API Development
+- JDBC and database operations
+- Frontend development with HTML, CSS, JavaScript, and React
+- Spring and Spring Boot as upcoming learning topics
+- REST API development
 
 ---
 
@@ -90,4 +105,4 @@ A Java-based application for managing vehicle rental operations using object-ori
 
 ## 💡 My Goal
 
-To continuously improve my programming skills, build meaningful software projects, and grow as a Java Backend Developer.
+To grow as a Java Backend Developer by strengthening my programming fundamentals, developing real-world applications, learning modern backend technologies, and contributing to meaningful software projects.
